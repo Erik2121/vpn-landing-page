@@ -1,6 +1,5 @@
 import React from "react";
-import "./css/header.scss";
-//import "../imgs/img1.png";
+import "./header.scss";
 function Header() {
   return (
     <div className="page">
@@ -67,7 +66,7 @@ function Header() {
           </button>
         </div>
         <div className="right-head">
-          <img src={require("../res/img1.png")} alt="img"></img>
+          <img src={require("../assets/img1.png")} alt="img"></img>
         </div>
       </div>
       <div className="container-sm details">

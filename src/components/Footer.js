@@ -1,5 +1,5 @@
 import React from "react";
-import "./css/footer.scss";
+import "./footer.scss";
 function Footer() {
   return (
     <div className="footer-container">

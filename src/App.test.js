@@ -1,8 +1,9 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders the header, plans and footer', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByText('Get Started')).toBeInTheDocument();
+  expect(screen.getAllByText('Select')).toHaveLength(3);
+  expect(screen.getByText('Privacy Policy')).toBeInTheDocument();
 });

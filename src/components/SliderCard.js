@@ -5,7 +5,7 @@ function SliderCard({ name, location, rating, mess, img }) {
     <div className="card-container">
       <div className="top-card">
         <div className="left-top-card">
-          <img src={require(`../../res/${img}`)} alt="img2"></img>
+          <img src={require(`../assets/${img}`)} alt="img2"></img>
           <div className="details-card">
             <div className="details-card-1">{name}</div>
             <div className="details-card-2">{location}</div>

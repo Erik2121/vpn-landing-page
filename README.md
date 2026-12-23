@@ -1,70 +1,40 @@
-# Getting Started with Create React App
+# LaslesVPN Landing Page
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A landing page for a fictional VPN service, built in React from an existing design. Made in 2022.
 
-## Available Scripts
+![Top of the landing page](docs/screenshot.png)
 
-In the project directory, you can run:
+**Built with:** React 18, Sass, Bootstrap 5, Create React App
 
-### `npm start`
+## What's inside
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The goal was to turn a finished design into code: layout, spacing, type and colors, from the hero down to the footer.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Sections:** hero, stats, features, pricing plans, server map, testimonials, sign-up banner and footer.
+- **Components:** the page is split into `Header`, `Main` and `Footer`. Testimonials share one `SliderCard` component that takes its content through props.
+- **Styling:** each component has its own Sass file. Bootstrap handles the container and flex utilities.
+- **Test:** a smoke test renders the whole page and checks that the main sections are there.
 
-### `npm test`
+```
+src/
+  components/   React components and their styles
+  assets/       images
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Run it
 
-### `npm run build`
+```
+npm install
+npm start
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+It opens at http://localhost:3000. Run the test with `npm test`.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Limitations
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- The layout is made for desktop, around 1440 px wide. It does not adapt to tablets or phones yet.
+- It is a static page: links, buttons and slider arrows don't do anything.
 
-### `npm run eject`
+## Credits
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Based on the LaslesVPN landing page design by Didi Kurniawan.

@@ -1,12 +1,12 @@
 import React from "react";
-import SliderCard from "./components/SliderCard";
-import "./css/main.scss";
+import SliderCard from "./SliderCard";
+import "./main.scss";
 function Main() {
   return (
     <main className="">
       <div className="top-main container-sm ">
         <div className="left-top-main">
-          <img src={require("../res/img2.png")} alt="img2"></img>
+          <img src={require("../assets/img2.png")} alt="img2"></img>
         </div>
         <div className="right-top-main">
           <p>We Provide Many Features You Can Use</p>
@@ -28,7 +28,7 @@ function Main() {
                 fill="#2FAB73"
               />
             </svg>
-            <span>Powerfull online protection.</span>
+            <span>Powerful online protection.</span>
           </li>
           <li>
             <svg
@@ -88,7 +88,7 @@ function Main() {
         <div className="mid-main-card section container-sm d-flex justify-content-between">
           <div className="card">
             <div className="card-top">
-              <img src={require("../res/1-plan.png")} alt="1-plan"></img>
+              <img src={require("../assets/1-plan.png")} alt="1-plan"></img>
             </div>
             <div className="card-plan-type">Free Plan</div>
             <div className="card-plan-details">
@@ -106,7 +106,7 @@ function Main() {
                       fill="#2FAB73"
                     />
                   </svg>
-                  <span>Unlimited Bandwitch</span>
+                  <span>Unlimited Bandwidth</span>
                 </li>
                 <li>
                   <svg
@@ -164,7 +164,7 @@ function Main() {
           </div>
           <div className="card">
             <div className="card-top">
-              <img src={require("../res/2-plan.png")} alt="1-plan"></img>
+              <img src={require("../assets/2-plan.png")} alt="1-plan"></img>
             </div>
             <div className="card-plan-type">Standard Plan</div>
             <div className="card-plan-details2">
@@ -182,7 +182,7 @@ function Main() {
                       fill="#2FAB73"
                     />
                   </svg>
-                  <span>Unlimited Bandwitch</span>
+                  <span>Unlimited Bandwidth</span>
                 </li>
                 <li>
                   <svg
@@ -242,7 +242,7 @@ function Main() {
                       fill="#2FAB73"
                     />
                   </svg>
-                  <span>Connect Anyware</span>
+                  <span>Connect Anywhere</span>
                 </li>
               </div>
             </div>
@@ -259,7 +259,7 @@ function Main() {
           </div>
           <div className="card">
             <div className="card-top">
-              <img src={require("../res/3-plan.png")} alt="1-plan"></img>
+              <img src={require("../assets/3-plan.png")} alt="1-plan"></img>
             </div>
             <div className="card-plan-type">Premium Plan</div>
             <div className="card-plan-details3">
@@ -277,7 +277,7 @@ function Main() {
                       fill="#2FAB73"
                     />
                   </svg>
-                  <span>Unlimited Bandwitch</span>
+                  <span>Unlimited Bandwidth</span>
                 </li>
                 <li>
                   <svg
@@ -337,7 +337,7 @@ function Main() {
                       fill="#2FAB73"
                     />
                   </svg>
-                  <span>Connect Anyware</span>
+                  <span>Connect Anywhere</span>
                 </li>
                 <li>
                   <svg
@@ -377,11 +377,11 @@ function Main() {
             you move locations.
           </div>
           <div className="map d-flex justify-content-center">
-            <img src={require("../res/map2.png")} alt="1-plan"></img>
+            <img src={require("../assets/map.png")} alt="1-plan"></img>
           </div>
         </div>
         <div className="brands d-flex justify-content-center">
-          <img src={require("../res/brands.png")} alt="1-plan"></img>
+          <img src={require("../assets/brands.png")} alt="1-plan"></img>
         </div>
         <div className="slider container-sm">
           <div className="slider-title">
@@ -397,7 +397,7 @@ function Main() {
               location={"Warsaw, Poland"}
               rating={"4.5"}
               mess={
-                " Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPNalways the best."
+                " Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best."
               }
               img={"img-card1.png"}
             />
@@ -406,7 +406,7 @@ function Main() {
               location={"Shanxi, China"}
               rating={"4.5"}
               mess={
-                " Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPNalways the best."
+                " Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best."
               }
               img={"img-card2.png"}
             />
@@ -415,7 +415,7 @@ function Main() {
               location={"Seoul, South Korea"}
               rating={"4.5"}
               mess={
-                " Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPNalways the best."
+                " Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best."
               }
               img={"img-card3.png"}
             />
